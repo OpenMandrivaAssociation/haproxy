@@ -6,6 +6,7 @@ License:	GPLv2+
 Group:		System/Servers
 URL:		https://haproxy.1wt.eu/
 Source0:	http://haproxy.1wt.eu/download/1.4/src/%{name}-%{version}.tar.gz
+BuildRequires:	make
 BuildRequires:	libpcre-devel
 
 %description
