@@ -1,10 +1,10 @@
 Name:		haproxy
 Version:	1.4.22
-Release:	2
+Release:	3
 Summary:	TCP/HTTP reverse proxy for high availability environments
 License:	GPLv2+
 Group:		System/Servers
-URL:		https://haproxy.1wt.eu/
+URL:		https://www.haproxy.org
 Source0:	http://haproxy.1wt.eu/download/1.4/src/%{name}-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	libpcre-devel
